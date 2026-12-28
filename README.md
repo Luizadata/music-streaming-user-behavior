@@ -11,7 +11,7 @@ Using 65,079 song plays from an online streaming service, I cleaned the data and
 
 > **Why it matters:** a streaming service plans releases, playlists and campaigns around when people listen. If the two cities behave differently, one schedule for both will miss part of the audience.
 
-📓 **[View the full notebook](https://nbviewer.org/github/Luizadata/music-streaming-user-behavior/blob/main/music_streaming_analysis.ipynb)** · *TripleTen Data Analyst program, Sprint 2*
+📓 **[View the full notebook](https://github.com/Luizadata/music-streaming-user-behavior/blob/main/music_streaming_analysis.ipynb)** · *TripleTen Data Analyst program, Sprint 2*
 
 ---
 
